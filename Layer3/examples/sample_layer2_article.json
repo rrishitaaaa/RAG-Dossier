@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC1234567",
+  "pmid": "12345678",
+  "doi": "10.0000/example",
+  "title": "Example target gene study",
+  "journal": "Example Journal",
+  "year": "2024",
+  "abstract": "BRCA1 is involved in DNA repair and tumor suppression.",
+  "sections": [
+    {
+      "section_number": 1,
+      "heading": "Introduction",
+      "section_type": "introduction",
+      "paragraphs": [
+        {
+          "paragraph_id": "PMC1234567_s1_p1",
+          "subsection": "",
+          "text": "BRCA1 is a tumor suppressor gene associated with breast cancer."
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "heading": "Methods",
+      "section_type": "methods",
+      "paragraphs": [
+        {
+          "paragraph_id": "PMC1234567_s2_p1",
+          "subsection": "",
+          "text": "BRCA1 expression was reduced using CRISPR knockout and western blot analysis in cultured cells."
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "heading": "Results",
+      "section_type": "results",
+      "paragraphs": [
+        {
+          "paragraph_id": "PMC1234567_s3_p1",
+          "subsection": "",
+          "text": "BRCA1 knockout increased DNA damage and reduced DNA repair activity, as demonstrated by western blot and survival analysis."
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "T1",
+      "label": "Table 1",
+      "caption": "BRCA1 expression summary",
+      "rows": [
+        [
+          "Gene",
+          "Expression"
+        ],
+        [
+          "BRCA1",
+          "High"
+        ]
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_id": "F1",
+      "label": "Figure 1",
+      "caption": "BRCA1 protein expression in tissue samples."
+    }
+  ],
+  "references": []
+}

@@ -1,0 +1,1 @@
+@echo off\npython layer3_pipeline.py --input %1 --gene %2\n

@@ -1,0 +1,1 @@
+#!/usr/bin/env bash\nset -euo pipefail\npython layer3_pipeline.py --input "${1:-../processed}" --gene "${2:?Usage: ./run_layer3.sh <layer2_processed_dir> <GENE>}"\n
