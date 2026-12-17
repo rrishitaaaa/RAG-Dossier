@@ -1,0 +1,976 @@
+{
+  "layer": "Layer 1 - Literature Acquisition & Curation",
+  "query_context": {
+    "target": {
+      "gene_symbol": "KRAS",
+      "approved_name": "KRas proto-oncogene, GTPase",
+      "ensembl_id": "ENSG00000133703",
+      "uniprot_id": "P01116",
+      "disease_ontology_id": "MONDO_0005233",
+      "mesh_ids": [
+        "MESH:D002289"
+      ]
+    },
+    "disease": "non-small cell lung carcinoma",
+    "organism": "Homo sapiens",
+    "taxon_id": "9606",
+    "search_queries": {
+      "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+      "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+      "openalex_query": "KRAS non-small cell lung carcinoma",
+      "crossref_query": "KRAS non-small cell lung carcinoma"
+    }
+  },
+  "summary": {
+    "unique_curated_articles": 25
+  },
+  "articles": [
+    {
+      "record_id": "ART_f9b7ffde55d7",
+      "doi": "10.1016/j.jtho.2026.106321",
+      "pmid": "43186729",
+      "title": "Sosimerasib for Pretreated Non-small-cell Lung Cancer Harboring KRASG12C Mutation: A Phase 2 Trial.",
+      "authors": [
+        "Zhong J",
+        "Zhou J",
+        "Wang H",
+        "Chu Q",
+        "Yu Y",
+        "Sun B",
+        "Yao Y",
+        "Sun L",
+        "Wang X",
+        "Luo Y",
+        "Tang K",
+        "Wang P",
+        "Huang Z",
+        "Zhao Y",
+        "Song X",
+        "Wang J",
+        "Cheng Y",
+        "Sun M",
+        "Zhuo M",
+        "Lu P",
+        "Shi J",
+        "Cui J",
+        "Wang P",
+        "Han L",
+        "Dong X",
+        "Song Q",
+        "Zhao M",
+        "Liu L",
+        "Guo S",
+        "Fan Y",
+        "Liu X",
+        "Jiang L",
+        "Min X",
+        "Gao X",
+        "Fei K",
+        "Dong L",
+        "Zhang N",
+        "Yang L",
+        "Wang Z",
+        "Wang J"
+      ],
+      "abstract": "KRASG12C mutation, occurring in 13% of lung adenocarcinomas, inhibits GTP hydrolysis and keeps KRAS in active state. Sosimerasib (JMKX001899) is a highly selective and irreversible inhibitor of GTPase KRASG12C and has shown promising antitumor activities. This phase 1/2, single-arm trial conducted at 57 tertiary care centers across China enrolled patients with KRASG12C mutated non-small-cell lung cancer (NSCLC). Eligible patients received oral sosimerasib 500 mg once daily in 3-week cycles. The primary end point was the independent review committee (IRC)-assessed objective response rate (ORR) according to RECIST version 1.1. Between October 31, 2023 and May 3, 2024, 252 patients were screened and 145 (median age, 63 years; male, 85.5%) were enrolled. The IRC-assessed ORR was 56.6% (95% CI, 48.1-64.8) and the median duration of response was 9.8 months. At the data cutoff (August 3, 2026), the IRC-assessed median progression-free survival (PFS) was 8.3 months (95% CI, 6.0-11.1). Median overall survival was 16.7 months (95% CI, 13.0-24.2). Among 145 patients, 65 (44.8%) experienced grade ≥ 3 treatment-related adverse events. Treatment discontinuation due to treatment-related adverse events was rare (1.4%) and no treatment-related death occurred. Co-occurring KEAP1, STK11 and SMARCA4 mutations correlated with significantly shorter median PFS. Notably, patients with KRASG12C variant allele frequency (VAF) <0.1% at cycle 2 day 1 had longer median PFS than those with VAF ≥0.1% (6.9 vs. 4.1 months; HR=0.4, 95%CI, 0.24-0.68). Sosimerasib showed promising antitumor activity, durable efficacy and tolerable safety in pretreated KRASG12C-mutated NSCLC, supporting further clinical development.",
+      "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_4ba59de13a85",
+      "doi": "10.1016/j.jtho.2026.106323",
+      "pmid": "43186728",
+      "title": "Phase II ETOP ADEPPT trial: Adagrasib in patients with pretreated KRASG12C-mutant NSCLC who are elderly or have a poor performance status.",
+      "authors": [
+        "Naidoo J",
+        "Lindsay CR",
+        "Vervita K",
+        "Massuti B",
+        "Ribi K",
+        "Metro G",
+        "Moran T",
+        "Sala Gonzalez MA",
+        "Berghmans T",
+        "Nadal E",
+        "Campelo RG",
+        "Favaretto A",
+        "Espinosa-Olarte P",
+        "Domine M",
+        "Korpanty G",
+        "Molinier O",
+        "Deshayes S",
+        "Calvert P",
+        "Roschitzki-Voser H",
+        "Ruepp B",
+        "Gasca-Ruchti A",
+        "Dafni U",
+        "Peters S",
+        "Stahel R"
+      ],
+      "abstract": "KRASG12C mutations occur in 10-15% of lung adenocarcinomas. Adagrasib has demonstrated activity in patients with pre-treated KRASG12C+ non-small cell lung cancer (NSCLC) with ECOG-PS 0-1. Clinical outcomes in patients who are elderly or have an ECOG-PS 2, are unknown. ETOP 22-22 ADEPPT is a prospective phase II trial of adagrasib (600mg bid until progression or unacceptable toxicity) in pretreated KRASG12C+ NSCLC, with two parallel single-arm cohorts: (A)patients ≥70years with ECOG-PS 0-1; (B)patients ≥18years with ECOG-PS 2. The primary endpoint was confirmed objective response rate by 12 weeks (ORR; RECISTv1.1). 34 patients/cohort provided 80% power to reject ORR≤15% versus 35%, at one-sided alpha 2.5% (success: ≥10 responders). Secondary endpoints included progression-free survival (PFS), overall survival (OS), safety, quality-of-life (QoL). From 12/06/2023-18/02/2025, 32/34 patients enrolled in cohorts A/B: 66%/62% male, 97%/97% former-current smokers, 100%/91% adenocarcinomas, 16%/32% with baseline brain lesions. Median follow-up was 16.8/18.5 months. In cohort-A, the primary endpoint was met (ORR=31%; 10 confirmed responses). Overall ORR (confirmed and unconfirmed) was 34%, median PFS/OS 7.6/9.5 months. In cohort-B, the primary endpoint was not met (ORR=18%; 6 confirmed responses). Overall ORR was 38%, median PFS/OS 2.7/4.3 months. Grade≥3 treatment-related adverse events occurred in 41%/62% of A/B patients, including one fatal event in cohort-B. 12-week mean QoL improvement was 2.3/6.6 in A/B, based on 18/11 patients still on treatment. Adagrasib demonstrated meaningful clinical benefit and manageable safety in elderly patients with ECOG-PS 0-1, while activity was limited for patients with ECOG-PS 2.",
+      "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_e74c6afa9c4d",
+      "doi": "10.3390/ijms272310902",
+      "pmid": "43176340",
+      "title": "Multiplexed CRISPR Screens Identify Drivers and Vulnerabilities of KRASG12C Inhibitor Resistance in NSCLC.",
+      "authors": [
+        "Zhang H",
+        "Zhao W",
+        "Wang X",
+        "Li Y",
+        "Ma S",
+        "Liang R",
+        "Cao Y",
+        "Fei T"
+      ],
+      "abstract": "KRASG12C inhibitors have transformed treatment for KRASG12C-mutant non-small-cell lung cancer (NSCLC), yet acquired resistance limits durable clinical benefit. How genetic alterations, cellular states and chromatin programs shape this resistance remains poorly defined. Here we integrate complementary CRISPR screens, genome-wide knockout, single-nucleotide variant (SNV)-targeted base editing and druggable gene vulnerability screening, with RNA-seq and ATAC-seq profiling across multiple KRASG12C-mutant NSCLC cell models. We show that the genetic and epigenetic causes of resistance is highly context-dependent. We identify recurrent proteasome-associated dependencies as candidate vulnerabilities and validate the clinically available proteasome inhibitor bortezomib as a potential therapeutic agent against KRASG12C inhibitor-resistant NSCLC cells. This work defines the gene- and SNV-level landscape of KRASG12C inhibitor resistance, maps linked transcriptional and chromatin states, and establishes a versatile functional genomic resource for investigating KRASG12C-mutant NSCLC.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_6c09d1cc3c29",
+      "doi": "10.3390/ijms272310808",
+      "pmid": "43176245",
+      "title": "Resistance to BET Inhibitors in NSCLC: Molecular Pathways, Metabolic-Epigenetic Crosstalk and the Emerging Role of BRD2.",
+      "authors": [
+        "Vecchio E",
+        "Garofalo C",
+        "Scicchitano S",
+        "Stella B",
+        "Quaresima B",
+        "Mesuraca M",
+        "Faniello MC"
+      ],
+      "abstract": "Lung cancer is the leading cause of cancer-related death worldwide, and non-small cell lung cancer (NSCLC) accounts for most cases. The bromodomain and extra-terminal (BET) proteins (BRD2, BRD3, BRD4 and BRDT) are epigenetic readers that sustain oncogenic transcription, and pan-BET inhibitors (BETis) such as JQ1, OTX015 and I-BET762 show preclinical activity in NSCLC. Clinical translation, however, is limited by intrinsic and acquired resistance. Sensitivity is heterogeneous: a subset of lung adenocarcinoma cell lines responds to JQ1 through MYC-independent suppression of FOSL1/AP-1 signaling, whereas KRAS/LKB1 co-mutant tumors are intrinsically refractory. This review summarizes BETi resistance mechanisms relevant to NSCLC, including CK2-mediated BRD4 phosphorylation, MYC reactivation and enhancer reprogramming, PI3K/AKT/mTOR and MAPK signaling, kinome reprogramming, ferritinophagy, and MCL1-mediated apoptotic evasion, noting where evidence comes from other tumor types. We highlight the interplay between metabolism and the epigenome, including acetyl-CoA availability and lipid, redox, and iron metabolism, and discuss the emerging role of BRD2 as a candidate adaptive resistance node. This review differs in focusing on NSCLC, in grading the evidence for each mechanism as demonstrated in NSCLC models or extrapolated from other tumor types, and in integrating the metabolic-epigenetic dimension of resistance. The evidence for BRD2 as a resistance node in NSCLC remains limited and preliminary, but it may provide a rationale for testing BRD2-directed co-targeting strategies. Finally, we discuss novel combinations targeting CK2, KRASG12C, EGFR, PI3K/mTOR, and BRD2, which offer a strategic roadmap to unlock the full therapeutic potential of BET-directed precision medicine in NSCLC.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_41a7d8699c5e",
+      "doi": "10.4292/wjgpt.130669",
+      "pmid": "43169205",
+      "title": "Co-reported immune checkpoint inhibitors and hepatotoxicity with KRAS G12C inhibitors: A pharmacovigilance study of sotorasib and adagrasib.",
+      "authors": [
+        "Bangolo A",
+        "Fwelo P",
+        "Bangolo S",
+        "Bukasa-Kakamba J"
+      ],
+      "abstract": "KRAS G12C inhibitors are used in non-small cell lung cancer (NSCLC) and colorectal cancer, often after immune checkpoint inhibitors (ICIs). Sotorasib given after anti-programmed cell death protein 1 or programmed death-ligand 1 therapy has been linked to severe immune-mediated hepatotoxicity. Whether adagrasib shares this risk, or whether it exceeds ICI hepatotoxicity itself, has not been examined in large datasets. To compare hepatotoxicity reporting for sotorasib and adagrasib by whether an ICI was co-reported and to explore a drug-ICI interaction. We analyzed 2021-2026 reports in the Food and Drug Administration Adverse Event Reporting System and its successor, the Adverse Event Monitoring System, with sotorasib or adagrasib as primary suspect drug. We calculated reporting odds ratios (RORs) with 95% confidence intervals (CIs) against all other reports and, as prespecified, within the cohort. ICI co-reporting does not verify treatment or timing. Exploratory analyses included interaction models, comparison with docetaxel in NSCLC, an additive measure and repetition with either drug in any role. Of 7979372 reports, 4499 involved sotorasib (n = 3515) or adagrasib (n = 984); 100 (2.2%) co-reported an ICI. Hepatotoxicity was reported in 18.7% of sotorasib (ROR = 9.54, 95%CI: 8.77-10.39) and 4.5% of adagrasib reports (ROR = 1.94, 95%CI: 1.44-2.63). In prespecified within-cohort comparisons, ICI co-reporting was associated with hepatotoxicity reporting for sotorasib (ROR = 2.59, 95%CI: 1.63-4.13) and adagrasib (ROR = 9.74, 95%CI: 3.58-26.49). In exploratory NSCLC models, the ratio of ICI odds ratios relative to docetaxel was 1.32 (95%CI: 0.59-2.97) for sotorasib, no evidence of a larger association, although a twofold difference was not excluded, and 5.02 (95%CI: 1.40-17.94) for adagrasib, based on 6 reports. With either drug in any role, they were 1.90 (95%CI: 1.16-3.13) and 2.68 (95%CI: 1.17-6.11). Hepatotoxicity reporting rose with ICI co-reporting. For sotorasib, excess over docetaxel's ICI association depended on drug-role definition; reports cannot establish treatment sequence.",
+      "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_a4b8d56cd3f4",
+      "doi": "10.1016/j.adro.2026.102176",
+      "pmid": "43143744",
+      "title": "Impact of KRAS Mutation Status on Stereotactic Radiosurgery Response in Non-Small Cell Lung Cancer With Brain Metastases.",
+      "authors": [
+        "Karim MU",
+        "Martinez C",
+        "Khan AMH",
+        "Buksh AR",
+        "Joseph A",
+        "Panet-Raymond V",
+        "Tsien C",
+        "Kopek N",
+        "Abdulkarim B"
+      ],
+      "abstract": "Lung cancer is the leading cause of brain metastases (BM), accounting for 50% of all BM. KRAS mutations, detected in up to 25% of cases by next-generation sequencing, are associated with aggressive tumor biology. This study aimed to investigate the incidence and outcomes of KRAS-mutant (KRAS+ve) lung cancer with BM treated with stereotactic radiosurgery (SRS). We conducted a retrospective analysis of 473 patients with stage IV non-small cell lung cancer (NSCLC) and BM, treated with SRS between 2018 and 2023 at a single tertiary cancer center. Among these, a total of 161 patients with next-generation sequencing-based KRAS status were analyzed. Outcomes were assessed using Kaplan-Meier survival analysis, Cox models, and propensity score matching (PSM), with central nervous system (CNS) progression-free survival (PFS) as the primary endpoint and overall survival (OS), extracranial PFS, recurrence patterns, and prognostic factors as secondary outcomes. Of the 161 patients, 81 (50.4%) had KRAS+ve and 80 (49.6%) had KRAS wild-type (KRAS-ve) NSCLC. Sixty-five patients (40%) had a single BM, craniotomy was performed in 83 patients (52%), and most patients 112 (70%) received a single SRS fraction. CNS recurrence rates were similar between the KRAS+ve and KRAS-ve cohorts (25 [31%] vs 29 [36%], P = .4), and these rates remained consistent regardless of SRS fractionation (P = .84) or the number of BM (P = .17). Furthermore, CNS PFS and OS did not differ significantly between the groups (P = .2, P = .5). Pre-PSM multivariate regression identified performance status, age, biologically effective dose (BED), BM size, salvage local treatment, and extracranial disease progression as prognostic factors for OS (P = .037). After PSM, BED was the only factor significantly associated with CNS PFS (P = .037). This study presents unique findings indicating that KRAS-mutant NSCLC with BM demonstrates noninferior intracranial outcomes after SRS compared with wild-type disease. Further prospective studies are needed to assess the impact of targeted KRAS inhibitors and the timing of upfront SRS on BM outcomes in stage IV KRAS-mutant NSCLC.",
+      "journal": "Advances in radiation oncology",
+      "date": "2027",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_0d8991cd7849",
+      "doi": "10.1007/s00280-026-04988-5",
+      "pmid": "43139946",
+      "title": "CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases.",
+      "authors": [
+        "Moss NS",
+        "Arbour KC",
+        "Adiraju S",
+        "de Stanchina E",
+        "Augello P",
+        "Reiner AS",
+        "Li BT"
+      ],
+      "abstract": "Brain metastases are common in KRAS G12C-mutant non-small cell lung cancer, but sotorasib CNS pharmacology remains incompletely defined. We investigated multi-compartment sotorasib distribution in patients undergoing brain metastasis resection. In this prospective window-of-opportunity study, two patients received 5 days of preoperative sotorasib before resection of KRAS G12C-mutant brain metastases. Sotorasib was measured by validated LC-MS/MS in plasma, CSF, brain metastases, and peritumoral operative-corridor brain. Tumor concentrations (224-654 ng/mL) substantially exceeded CSF (7-20 ng/mL). Tumor-to-plasma ratios ranged from 0.15 to 0.41. CSF concentrations were lower than all other CNS compartments including peritumoral brain. These data demonstrate feasibility of multi-compartment CNS pharmacokinetic sampling and caution against using single-timepoint CSF as a standalone surrogate for brain-metastasis drug exposure. NCT06807619, registered January 29, 2025.",
+      "journal": "Cancer chemotherapy and pharmacology",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_6bb2c447d099",
+      "doi": "10.1016/j.ccell.2026.11.008",
+      "pmid": "43139028",
+      "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC.",
+      "authors": [
+        "Morris BB",
+        "Nilsson MB",
+        "Earlie EM",
+        "Gardner EE",
+        "Liu X",
+        "Molkentine D",
+        "Yu X",
+        "Treviño S",
+        "Chen H",
+        "Halliday A",
+        "Xi Y",
+        "Wang J",
+        "Gibbons DL",
+        "Zhang J",
+        "Laughney AM",
+        "Elamin Y",
+        "Vokes NI",
+        "Le X",
+        "Heymach JV"
+      ],
+      "abstract": "Drug-tolerant persister cells (DTPCs) represent the earliest progeny of resistant disease and play key roles in targeted therapy resistance. Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population. KAB DTPCs exhibit decreased alveolar features and label non-overlapping populations that upregulate diverse resistance mechanisms. Genetic perturbation of KRT17 was sufficient to shift DTPC sensitivity to osimertinib, highlighting a causal role for KRT17. Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment. Additionally, we find KAB DTPCs appear following targeted therapy administration across driver contexts, with extension to ALK-fusion, RET-fusion, and KRAS-mutant lung adenocarcinoma. We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+      "journal": "Cancer cell",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_f268fb7eb8c5",
+      "doi": "10.21873/anticanres.18485",
+      "pmid": "43132541",
+      "title": "Dual Inhibition of MEK and mTOR Induces Caspase-8-associated Apoptosis in KRAS G12C-mutant Lung Cancer Cells.",
+      "authors": [
+        "Kim S",
+        "Jeong EH",
+        "Lee TG",
+        "Kim H",
+        "Kim CH"
+      ],
+      "abstract": "KRAS proto-oncogene, GTPase (KRAS) mutations are major oncogenic drivers in non-small cell lung cancer (NSCLC), with the glycine-to-cysteine substitution at codon 12 (G12C) variant representing the most frequent subtype. Despite the recent clinical availability of KRAS G12C-targeted inhibitors, acquired resistance remains a major challenge, highlighting the need for alternative therapeutic strategies to overcome this resistance. Therefore, this study aimed to investigate the antitumor efficacy and underlying mechanisms of dual mitogen-activated protein kinase kinase (MEK) and mechanistic target of rapamycin (mTOR) inhibition using trametinib and temsirolimus in KRAS G12C-mutant NSCLC. The antiproliferative effects of trametinib and temsirolimus, alone or in combination, were evaluated in KRAS-mutant NSCLC cell lines using a cell viability assay, and drug synergy was determined by calculating the combination index. Cell cycle distribution and apoptosis induction were analyzed by flow cytometry and western blotting. The in vivo antitumor efficacy of the combination was further investigated in an H358 xenograft model established in BALB/c nude mice by monitoring tumor volume. Notably, the combination treatment synergistically inhibited cell proliferation across diverse KRAS-mutant NSCLC cell lines, with the magnitude of synergy varying according to co-mutation context. In H358 cells, which are tumor protein p53 (TP53)-null, the combination induced G1-phase cell cycle arrest and apoptosis accompanied by caspase-8 cleavage and upregulation of death receptor-associated proteins. Mechanistically, nuclear factor-κB (NF-κB) was identified as an upstream regulator of caspase-8 activation in H358 cells following dual MEK and mTOR inhibition. In vivo, trametinib and temsirolimus co-treatment markedly suppressed tumor growth in an H358 xenograft model. These findings support dual MEK and mTOR inhibition as a promising therapeutic strategy for KRAS G12C-mutant NSCLC, providing a potential alternative route to apoptosis even in cases harboring TP53 loss-of-function alterations.",
+      "journal": "Anticancer research",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_57e176920d26",
+      "doi": "10.1016/j.jtho.2026.104164",
+      "pmid": "43132470",
+      "title": "Two Decades of Advances in Targeted Therapy for NSCLC: Journal of Thoracic Oncology 20th Anniversary Series.",
+      "authors": [
+        "Ou SI",
+        "Calles A",
+        "Tzeng A",
+        "Tsou F",
+        "Luo J",
+        "Yao Z",
+        "Dias JM",
+        "Pilotto S",
+        "Minchom A",
+        "Reguart N",
+        "Li C",
+        "Hu Y",
+        "Ang DJM",
+        "Park CJ",
+        "Xu Y",
+        "Arter ZL",
+        "Xu J",
+        "Xue J",
+        "Aldecoa KAT",
+        "Song Z",
+        "Li A",
+        "Xue J",
+        "Liu SM",
+        "Zheng MM",
+        "Reungwetwattana T",
+        "Liang W",
+        "Li MSC",
+        "Horinouchi H",
+        "Nagasaka M",
+        "Soo RA",
+        "Wilson FH"
+      ],
+      "abstract": "The initial conditional approval of gefitinib monotherapy in 2003 without the need for biomarker selection largely and swiftly led to the discovery of activating EGFR mutations in 2004 through genotyping exceptional gefitinib responders. The seminal IPASS trial results in 2008 gradually shifted the paradigm of NSCLC treatment from a histologic to a molecular approach. In the past quarter century (2000-2025), we have witnessed the establishment of generations of targeted therapies for classical EGFR+ NSCLC from stage IB to IV. Currently, there are approved targeted therapies for EGFR \"non-resistance\" mutations, EGFR exon 20 insertions, HER2 sensitizing mutations receptor tyrosine kinase fusions (ALK, ROS1, RET, NTRK1-3 [but not FGFR, MET, or LTK despite available inhibitors]), ligand fusions (NRG1), KRAS G12C mutations, BRAF V600E, MET exon 14 mutations, de novo MET amplification, and HER2 and MET protein overexpression, respectively. We are at the cusp of having KRAS inhibitors for KRAS non-G12C mutations and PRMT5 inhibitors (PRMT5is) for MTAP homozygous deletions. Our growing understanding of the RAS-RAF pathways should guide the targeting of RIT1 mutations, RASGRF1/2 fusions, MAP2K1 (MEK) class I to III mutations, and NUTM1 fusions that constitute a uniformly aggressive and lethal subset of squamous cell carcinoma of the lung. Actionable alterations can act as acquired resistances to each other, necessitating combination therapy development. Many of these actionable alterations are diagnosed in young never-smokers. The use of these targeted therapies during pregnancy will become an increasingly challenging management issue, especially in the adjuvant setting. This review provides a nostalgic odyssey from the pre-dawn of targeted therapy to its ever-bright future.",
+      "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+      "date": "2026",
+      "sources": [
+        "PubMed"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "PubMed"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_609bb9c50db1",
+      "doi": "10.1016/j.molonc.2015.06.003",
+      "pmid": "26130327",
+      "title": "5‐Fluorouracil preferentially sensitizes mutant KRAS non‐small cell lung carcinoma cells to TRAIL‐induced apoptosis",
+      "authors": [
+        "Haizhen Wang",
+        "Tao Yang",
+        "Xiangwei Wu"
+      ],
+      "abstract": "Mutations in the KRAS gene are very common in non-small cell lung cancer (NSCLC), but effective therapies targeting KRAS have yet to be developed. Interest in tumor necrosis factor-related apoptosis-inducing ligand (TRAIL), a potent inducer of cell death, has increased following the observation that TRAIL can selectively kill a wide variety of human cancer cells without killing normal cells both in vitro and in xenograft models. However, results from clinical trials of TRAIL-based therapy are disappointingly modest at best and many have demonstrated a lack of therapeutic benefit. Current research has focused on selecting a subpopulation of cancer patients who may benefit from TRAIL-based therapy and identifying best drugs to work with TRAIL. In the current study, we found that NSCLC cells with a KRAS mutation were highly sensitive to treatment with TRAIL and 5-fluorouracil (5FU). Compared with other chemotherapeutic agents, 5FU displayed the highest synergy with TRAIL in inducing apoptosis in mutant KRAS NSCLC cells. We also found that, on a mechanistic level, 5FU preferentially repressed survivin expression and induced expression of TRAIL death receptor 5 to sensitize NSCLC cells to TRAIL. The combination of low-dose 5FU and TRAIL strongly inhibited xenograft tumor growth in mice. Our results suggest that the combination of TRAIL and 5FU may be beneficial for patients with mutant KRAS NSCLC.",
+      "journal": "Molecular Oncology",
+      "date": "2015",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_15f7c84b823f",
+      "doi": "10.1016/j.lungcan.2021.07.005",
+      "pmid": "34417059",
+      "title": "On target: Rational approaches to KRAS inhibition for treatment of non-small cell lung carcinoma",
+      "authors": [
+        "Colin R. Lindsay",
+        "Marina Chiara Garassino",
+        "Ernest Nadal",
+        "Katarina Öhrling",
+        "Matthias Scheffler",
+        "Julien Mazières"
+      ],
+      "abstract": "Non-small cell lung carcinoma (NSCLC) is a leading cause of cancer death. Approximately one-third of patients with NSCLC have a KRAS mutation. KRASG12C, the most common mutation, is found in ~13% of patients. While KRAS was long considered 'undruggable', several novel direct KRASG12C inhibitors have shown encouraging signs of efficacy in phase I/II trials and one of these (sotorasib) has recently been approved by the US Food and Drug Administration. This review examines the role of KRAS mutations in NSCLC and the challenges in targeting KRAS. Based on specific KRAS biology, it reports exciting progress, exploring the use of novel direct KRAS inhibitors as monotherapy or in combination with other targeted therapies, chemotherapy, and immunotherapy.",
+      "journal": "Lung Cancer",
+      "date": "2021",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_e07c9bf4c1bb",
+      "doi": "10.1016/j.lungcan.2011.01.029",
+      "pmid": "21477882",
+      "title": "Frequency and clinicopathologic correlates of KRAS amplification in non-small cell lung carcinoma",
+      "authors": [
+        "Patrick L Wagner",
+        "Ann‐Cathrin Stiedl",
+        "Theresia Wilbertz",
+        "Karen Petersen",
+        "Veit J. Scheble",
+        "Roopika Menon",
+        "Markus Reischl",
+        "Ralf Mikut",
+        "Mark A. Rubin",
+        "Falko Fend",
+        "Holger Moch",
+        "Alex Soltermann",
+        "Walter Weder",
+        "Nasser Khaled Altorki",
+        "Sven Perner"
+      ],
+      "abstract": "",
+      "journal": "Lung Cancer",
+      "date": "2011",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_3eaa27be681f",
+      "doi": "10.1038/cddis.2013.312",
+      "pmid": "24071646",
+      "title": "Atorvastatin overcomes gefitinib resistance in KRAS mutant human non-small cell lung carcinoma cells",
+      "authors": [
+        "J Chen",
+        "H Bi",
+        "J Hou",
+        "X Zhang",
+        "C Zhang",
+        "Liling Yue",
+        "Xinyu Wen",
+        "D Liu",
+        "Shi H",
+        "Jingping Yuan",
+        "Jingke Liu",
+        "B Liu"
+      ],
+      "abstract": "The exact influence of statins on gefitinib resistance in human non-small cell lung cancer (NSCLC) cells with KRAS mutation alone or KRAS/PIK3CA and KRAS/PTEN comutations remains unclear. This work found that transfection of mutant KRAS plasmids significantly suppressed the gefitinib cytotoxicity in Calu3 cells (wild-type KRAS). Gefitinib disrupted the Kras/PI3K and Kras/Raf complexes in Calu3 cells, whereas not in Calu3 KRAS mutant cells. These trends were corresponding to the expression of pAKT and pERK in gefitinib treatment. Atorvastatin (1 μM) plus gefitinib treatment inhibited proliferation, promoted cell apoptosis, and reduced the AKT activity in KRAS mutant NSCLC cells compared with gefitinib alone. Atorvastatin (5 μM) further enhanced the gefitinib cytotoxicity through concomitant inhibition of AKT and ERK activity. Atorvastatin could interrupt Kras/PI3K and Kras/Raf complexes, leading to suppression of AKT and ERK activity. Similar results were also obtained in comutant KRAS/PTEN or KRAS/PIK3CA NSCLC cells. Furthermore, mevalonate administration reversed the effects of atorvastatin on the Kras/Raf and Kras/PI3K complexes, as well as AKT and ERK activity in both A549 and Calu1 cells. The in vivo results were similar to those obtained in vitro. Therefore, mutant KRAS-mediated gefitinib insensitivity is mainly derived from failure to disrupt the Kras/Raf and Kras/PI3K complexes in KRAS mutant NSCLC cells. Atorvastatin overcomes gefitinib resistance in KRAS mutant NSCLC cells irrespective of PIK3CA and PTEN statuses through inhibition of HMG-CoA reductase-dependent disruption of the Kras/Raf and Kras/PI3K complexes.",
+      "journal": "Cell Death and Disease",
+      "date": "2013",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_465b81a51536",
+      "doi": "10.1097/01268031-201042001-00146",
+      "pmid": "",
+      "title": "Synchronous EGFR and KRAS mutations in non-small cell lung carcinoma",
+      "authors": [
+        "Nathan Tobias Harvey",
+        "Nancy V. Lerda",
+        "Graeme J. Casey",
+        "Glenice Cheetham"
+      ],
+      "abstract": "",
+      "journal": "Pathology",
+      "date": "2010",
+      "sources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex",
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_1b43238eb444",
+      "doi": "10.1038/mt.2014.18",
+      "pmid": "24496383",
+      "title": "Synthetic Lethal Therapy for KRAS Mutant Non-small-cell Lung Carcinoma with Nanoparticle-mediated CDK4 siRNA Delivery",
+      "authors": [
+        "Chengqiong Mao",
+        "Menghua Xiong",
+        "Yang Liu",
+        "Song Shen",
+        "Xiao‐Jiao Du",
+        "Xianzhu Yang",
+        "Shuang Dou",
+        "Peizhuo Zhang",
+        "Jun Wang"
+      ],
+      "abstract": "The KRAS mutation is present in ~20% of lung cancers and has not yet been effectively targeted for therapy. This mutation is associated with a poor prognosis in non-small-cell lung carcinomas (NSCLCs) and confers resistance to standard anticancer treatment drugs, including epidermal growth factor receptor tyrosine kinase inhibitors. In this study, we exploited a new therapeutic strategy based on the synthetic lethal interaction between cyclin-dependent kinase 4 (CDK4) downregulation and the KRAS mutation to deliver micellar nanoparticles (MNPs) containing small interfering RNA targeting CDK4 (MNPsiCDK4) for treatment in NSCLCs harboring the oncogenic KRAS mutation. Following MNPsiCDK4 administration, CDK4 expression was decreased, accompanied by inhibited cell proliferation, specifically in KRAS mutant NSCLCs. However, this intervention was harmless to normal KRAS wild-type cells, confirming the proposed mechanism of synthetic lethality. Moreover, systemic delivery of MNPsiCDK4 significantly inhibited tumor growth in an A549 NSCLC xenograft murine model, with depressed expression of CDK4 and mutational KRAS status, suggesting the therapeutic promise of MNPsiCDK4 delivery in KRAS mutant NSCLCs via a synthetic lethal interaction between KRAS and CDK4.",
+      "journal": "Molecular Therapy",
+      "date": "2014",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_95fdc36a0858",
+      "doi": "10.1097/jto.0b013e31820517a3",
+      "pmid": "21266922",
+      "title": "Suitability of Thoracic Cytology for New Therapeutic Paradigms in Non-small Cell Lung Carcinoma: High Accuracy of Tumor Subtyping and Feasibility of EGFR and KRAS Molecular Testing",
+      "authors": [
+        "Natasha Rekhtman",
+        "Suzanne M. Brandt",
+        "Carlie Sigel",
+        "Maria A. Friedlander",
+        "Gregory J. Riely",
+        "William David Travis",
+        "Maureen Frances Zakowski",
+        "Andre Luis Moreira"
+      ],
+      "abstract": "",
+      "journal": "Journal of Thoracic Oncology",
+      "date": "2011",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_526204c4f304",
+      "doi": "10.1309/ajcpf10zunsolifg",
+      "pmid": "19762526",
+      "title": "In Situ Evidence of KRAS Amplification and Association With Increased p21 Levels in Non–Small Cell Lung Carcinoma",
+      "authors": [
+        "Patrick L Wagner",
+        "Sven Perner",
+        "David S. Rickman",
+        "Christopher J. Lafargue",
+        "Naoki Kitabayashi",
+        "Stephen F. Johnstone",
+        "Barbara A. Weir",
+        "Matthew M. Meyerson",
+        "Nasser Khaled Altorki",
+        "Mark A. Rubin"
+      ],
+      "abstract": "Recent advances in the characterization of the lung cancer genome have suggested that KRAS may frequently be amplified, although little is known regarding the significance of this finding. This is in contrast with activating mutations of KRAS, which occur in approximately 20% of non-small cell lung carcinomas (NSCLCs). We used fluorescence in situ hybridization to provide direct evidence of KRAS amplification for the first time in clinical specimens. We detected amplification in 7 of 100 consecutive NSCLCs, with a concurrent activating KRAS mutation in 4 cases. KRAS amplification was associated with greater expression of p21 as assessed by quantitative immunohistochemical analysis (P = .015). Our data indicate that a sizable subgroup of NSCLCs harbor KRAS amplification, some of which also contain point mutations, and suggest that an increased KRAS copy number may drive p21 overexpression. KRAS amplification may define a unique clinicopathologic subset of NSCLCs with potentially altered responsiveness to targeted therapies.",
+      "journal": "American Journal of Clinical Pathology",
+      "date": "2009",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_359fde21680f",
+      "doi": "",
+      "pmid": "",
+      "title": "Diagnostic Value of KRAS Mutation in Non-small Cell Lung Carcinoma",
+      "authors": [
+        "Julianna Mastroianni"
+      ],
+      "abstract": "The kirsten rat sarcoma viral oncogene (KRAS) is found to be one of the most common mutated genes in non-small cell lung cancer (NSCLC). Decades have passed and researchers are still faced with difficulties understanding how the KRAS oncogene works and ways that it can be inhibited to provide NSCLC patients with a better prognosis. The three most common molecular methods for detecting the presence of KRAS are circulating free DNA (cfDNA), Sanger capillary sequencing and next generation sequencing (NGS). The specificity and sensitivity for detecting KRAS mutants has markedly improved and continues to advance by reducing cost and amount of specimen needed. In many cases of NSCLC, epidermal growth factor receptor (EGFR) mutations are also found as frequently mutated. The discovery of an EGFR mutation is typically reflexed with KRAS testing since KRAS is found downstream of EGFR and tends to reduce the success of tyrosine kinase inhibitors used to treat EGFR mutated tumors. The trouble with KRAS is the insensitivity of upstream EGFR inhibition and the continuation of pathway signaling of BRAF/MEK/ERK leading to uncontrollable proliferation of the tumor cells. This literature review provides an overview of how KRAS is detected, how it effects downstream pathways and the future possibilities for treatment and more sensitive methodologies.",
+      "journal": "Digital Commons - URI (University of Rhode Island)",
+      "date": "2018",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_1ae7ba049319",
+      "doi": "10.3390/ijerph110909491",
+      "pmid": "25222473",
+      "title": "Increased NQO1 but Not c-MET and Survivin Expression in Non-Small Cell Lung Carcinoma with KRAS Mutations",
+      "authors": [
+        "Ahmet Uğur Yılmaz",
+        "Nehad Mohamed",
+        "Kara Patterson",
+        "Yan Tang",
+        "Konstantin Shilo",
+        "Miguel Angel Villalona-Calero",
+        "Michael E Davis",
+        "Xiaoping Zhou",
+        "Wendy L. Frankel",
+        "Gregory A. Otterson",
+        "Howard D. Beall",
+        "Weiqiang Zhao"
+      ],
+      "abstract": "Cigarette smoking is one of the most significant public health issues and the most common environmental cause of preventable cancer deaths worldwide. EGFR (Epidermal Growth Factor Receptor)-targeted therapy has been used in the treatment of LC (lung cancer), mainly caused by the carcinogens in cigarette smoke, with variable success. Presence of mutations in the KRAS (Kirsten rat sarcoma viral oncogene homolog) driver oncogene may confer worse prognosis and resistance to treatment for reasons not fully understood. NQO1 (NAD(P)H:quinone oxidoreductase), also known as DT-diaphorase, is a major regulator of oxidative stress and activator of mitomycins, compounds that have been targeted in over 600 pre-clinical trials for treatment of LC. We sequenced KRAS and investigated expression of NQO1 and five clinically relevant proteins (DNMT1, DNMT3a, ERK1/2, c-MET, and survivin) in 108 patients with non-small cell lung carcinoma (NSCLC). NQO1, ERK1/2, DNMT1, and DNMT3a but not c-MET and survivin expression was significantly more frequent in patients with KRAS mutations than those without, suggesting the following: (1) oxidative stress may play an important role in the pathogenesis, worse prognosis, and resistance to treatment reported in NSCLC patients with KRAS mutations, (2) selecting patients based on their KRAS mutational status for future clinical trials may increase success rate, and (3) since oxidation of nucleotides also specifically induces transversion mutations, the high rate of KRAS transversions in lung cancer patients may partly be due to the increased oxidative stress in addition to the known carcinogens in cigarette smoke.",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "date": "2014",
+      "sources": [
+        "OpenAlex"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "OpenAlex"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_9c1e2584799c",
+      "doi": "10.26226/morressier.596648e4d462b80290b5221d",
+      "pmid": "",
+      "title": "Impact of KRAS mutations in early stage non-small cell lung cancer",
+      "authors": [
+        "Sadeghi Pejman"
+      ],
+      "abstract": "",
+      "journal": "",
+      "date": "2017",
+      "sources": [
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_3ace3f2001b2",
+      "doi": "10.1002/psb.0010047",
+      "pmid": "",
+      "title": "Sotorasib approved for KRAS G12C-mutated non-small cell lung cancer",
+      "authors": [],
+      "abstract": "",
+      "journal": "News Digital Object Group",
+      "date": "2021",
+      "sources": [
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_df59a8f2010f",
+      "doi": "10.1164/ajrccm-conference.2020.201.1_meetingabstracts.a4099",
+      "pmid": "",
+      "title": "Kras Gene Mutation in Bronchoscopy Samples of Non Small Cell Carcinoma Lung: Relation with Smoking Status and KRAS Oncoprotein Expression",
+      "authors": [
+        "Kulshrestha R.",
+        "Nupur K.",
+        "Spalgias S.",
+        "Mrigpuri P.",
+        "Menon B.",
+        "Kumar R."
+      ],
+      "abstract": "",
+      "journal": "B66. TOBACCO ASSOCIATED LUNG INJURY AND MALIGNANCY",
+      "date": "2020",
+      "sources": [
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_ddab3d144083",
+      "doi": "10.4018/979-8-3373-2096-0.ch001",
+      "pmid": "",
+      "title": "Non-Small Cell Lung Carcinoma (NSCLC) and Underlying Causes",
+      "authors": [
+        "Phutela Kanika",
+        "Sharma Sadhna"
+      ],
+      "abstract": "Amongst various cancers, lung cancer is the most aggressive cancer type indiscriminative of the gender. According to the International Agency for Research on Cancer (IARC) in GLOBOCAN 2022, around 2.5 million new lung cancer cases were detected and 1.8 million deaths occurred. Lung cancer is classified into two types: small-cell carcinomas, and non-small cell carcinomas. NSCLC is the most common type contributing to up to 85% of lung cancers. Lung cancer cells have alterations in the mechanisms governing proliferation of normal cells and commonly observed genetic alterations in NSCLC include KRAS, EGFR, HER2, MEK, BRAF, and PI3K. Smoking is the main risk factor for lung cancer and is more common in men than in women. Chemotherapy, radiation therapy, and surgical resection are commonly used therapies for NSCLC but due to their few limitations, discovery of newer targets and anticancer drugs with improved bioavailability and lower systemic toxicity is required for NSCLC treatment.",
+      "journal": "Advancements in the Diagnostics and Therapeutics for Non-Small Cell Lung Carcinoma (NSCLC)",
+      "date": "2025",
+      "sources": [
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    },
+    {
+      "record_id": "ART_e2d50148b3bb",
+      "doi": "10.20944/preprints202111.0504.v1",
+      "pmid": "",
+      "title": "KRAS-Mutant Non–Small Cell Lung Cancer: Recent Progress",
+      "authors": [
+        "shu chun",
+        "Liu Yuling",
+        "Zhou chunlu"
+      ],
+      "abstract": "The KRAS mutant population has been undruggable for 40 years. G12C inhibitors and immunotherapy are the beginning of success. It is necessary to summarize the successful experience of the existing treatment model and explore the direction of the next treatment. In this review, we discuss the latest developments in targeted therapy and immunotherapy for KRAS-mutation NSCLC, aiming to provide direction or enlightenment for future treatment strategies.",
+      "journal": "",
+      "date": "2021",
+      "sources": [
+        "Crossref"
+      ],
+      "provenance": {
+        "retrieved_at_utc": "2026-12-15T10:24:01.557811+00:00",
+        "sources": [
+          "Crossref"
+        ],
+        "target_ensembl_id": "ENSG00000133703",
+        "disease_ontology_id": "MONDO_0005233",
+        "queries_used": {
+          "pubmed_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\")[Title/Abstract] AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")[Title/Abstract] AND (inhibitor OR \"drug target\" OR \"clinical trial\" OR safety OR resistance)",
+          "europe_pmc_query": "(\"KRAS\" OR \"'C-K-RAS\" OR \"C-K-RAS\") AND (\"non-small cell lung carcinoma\" OR \"NSCLC\")",
+          "openalex_query": "KRAS non-small cell lung carcinoma",
+          "crossref_query": "KRAS non-small cell lung carcinoma"
+        }
+      }
+    }
+  ]
+}
