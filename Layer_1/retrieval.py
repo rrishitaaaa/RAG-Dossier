@@ -2,7 +2,7 @@ import time
 import xml.etree.ElementTree as ET
 import requests
 
-EMAIL = "your_email@example.com"  # Replace with your email for polite API pools
+EMAIL = "your_email@example.com"
 
 
 def fetch_pubmed(query: str, max_results: int = 10) -> list[dict]:
@@ -60,14 +60,42 @@ def fetch_crossref(query: str, max_results: int = 10) -> list[dict]:
     return [{"source": "Crossref", "raw": item} for item in items]
 
 
+def fetch_nlm_dataset_catalog(query: str, max_results: int = 10) -> list[dict]:
+    """Queries the NLM Dataset Catalog Public API v1 via POST (supports Boolean + MeSH expansion)."""
+    payload = {
+        "q": query,
+        "page": 1,
+        "size": min(max_results, 50),
+        "sort": "relevancy",
+        "exclude_future": True,
+    }
+    r = requests.post(
+        "https://datasetcatalog.nlm.nih.gov/public/api/v1",
+        json=payload,
+        headers={"Accept": "application/json", "Content-Type": "application/json"},
+        timeout=30,
+    )
+    r.raise_for_status()
+    data = r.json()
+    items = (
+        data.get("results")
+        or data.get("datasets")
+        or data.get("items")
+        or data.get("data")
+        or []
+    )
+    return [{"source": "NLMDatasetCatalog", "raw": item} for item in items]
+
+
 def retrieve_all_sources(queries: dict, max_per_source: int = 10) -> list[dict]:
-    """Fetches raw records from PubMed, Europe PMC, OpenAlex, and Crossref."""
+    """Fetches raw records from PubMed, Europe PMC, OpenAlex, Crossref, and NLM Dataset Catalog."""
     all_raw = []
     sources = [
         ("PubMed", fetch_pubmed, queries["pubmed_query"]),
         ("EuropePMC", fetch_europe_pmc, queries["europe_pmc_query"]),
         ("OpenAlex", fetch_openalex, queries["openalex_query"]),
         ("Crossref", fetch_crossref, queries["crossref_query"]),
+        ("NLMDatasetCatalog", fetch_nlm_dataset_catalog, queries["nlm_dataset_query"]),
     ]
     for name, fn, q in sources:
         try:

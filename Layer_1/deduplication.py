@@ -1,13 +1,16 @@
 import re
 
+
 def _normalize_title(title: str) -> str:
     return re.sub(r"[^a-z0-9]", "", title.lower())
+
 
 def deduplicate_articles(articles: list[dict]) -> list[dict]:
     unique, seen_doi, seen_pmid, seen_title = [], {}, {}, {}
     for art in articles:
         doi = art.get("doi", "").strip().lower()
         pmid = art.get("pmid", "").strip()
+        pmcid = art.get("pmcid", "").strip()
         norm_title = _normalize_title(art.get("title", ""))
 
         existing = None
@@ -21,11 +24,13 @@ def deduplicate_articles(articles: list[dict]) -> list[dict]:
         if existing:
             if art["source"] not in existing["sources"]:
                 existing["sources"].append(art["source"])
-            if not existing["abstract"] and art["abstract"]:
+            if not existing.get("abstract") and art.get("abstract"):
                 existing["abstract"] = art["abstract"]
-            if not existing["pmid"] and pmid:
+            if not existing.get("pmid") and pmid:
                 existing["pmid"] = pmid
-            if not existing["doi"] and doi:
+            if not existing.get("pmcid") and pmcid:
+                existing["pmcid"] = pmcid
+            if not existing.get("doi") and doi:
                 existing["doi"] = doi
         else:
             record = {**art, "sources": [art["source"]]}

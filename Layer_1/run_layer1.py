@@ -28,25 +28,29 @@ def main():
     print("1.5 Generating Multi-Source Search Queries...")
     queries = generate_search_queries(resolved)
 
-    print("1.6 Retrieving Literature (PubMed, Europe PMC, OpenAlex, Crossref)...")
+    print("1.6 Retrieving Literature & Datasets (PubMed, Europe PMC, OpenAlex, Crossref, NLM Dataset Catalog)...")
     raw_records = retrieve_all_sources(queries, max_per_source=10)
 
-    print("1.7 Extracting Uniform Metadata...")
+    print("1.7 Extracting Uniform Metadata (including PMCIDs)...")
     extracted = extract_metadata(raw_records)
 
     print("1.8 Deduplicating Records (DOI / PMID / Title)...")
-    unique_articles = deduplicate_articles(extracted)
-    print(f"   -> {len(extracted)} raw -> {len(unique_articles)} unique")
+    unique_records = deduplicate_articles(extracted)
+    print(f"   -> {len(extracted)} raw -> {len(unique_records)} unique")
 
     print("1.9 Filtering for Target & Disease Relevance...")
-    relevant_articles = filter_relevant_articles(unique_articles, resolved)
-    print(f"   -> {len(relevant_articles)} relevant articles kept")
+    relevant_records = filter_relevant_articles(unique_records, resolved)
+    n_articles = sum(1 for r in relevant_records if r.get("record_type") != "dataset")
+    n_datasets = sum(1 for r in relevant_records if r.get("record_type") == "dataset")
+    pmcids = list(dict.fromkeys(r["pmcid"] for r in relevant_records if r.get("pmcid")))
+    print(f"   -> {len(relevant_records)} relevant records kept ({n_articles} articles, {n_datasets} datasets)")
+    print(f"   -> {len(pmcids)} PMC IDs ready for Layer 2: {pmcids}")
 
     print("1.10 Attaching Source Provenance & Traceability...")
-    tracked_articles = attach_provenance(relevant_articles, queries, resolved)
+    tracked_records = attach_provenance(relevant_records, queries, resolved)
 
     print("1.11 Organizing & Storing Layer 1 Output...")
-    out_file = save_layer1_output(resolved, queries, tracked_articles)
+    out_file = save_layer1_output(resolved, queries, tracked_records)
     print(f"\nLayer 1 Complete! Curated output saved to: {out_file}")
 
 
