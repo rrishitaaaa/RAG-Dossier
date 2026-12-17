@@ -9,7 +9,7 @@ You need Python 3.9 or newer. These commands are for Mac. On Windows, use `.venv
 
 ```
 git clone https://github.com/rrishitaaaa/RAG-Dossier.git
-cd RAG-Dossier
+cd RAG-Dossier/layer_1_to_3
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```

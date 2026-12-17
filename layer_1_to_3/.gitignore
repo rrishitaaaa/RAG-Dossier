@@ -1,9 +1,6 @@
 .venv/
-.idea/
-.claude/
 .DS_Store
 __pycache__/
 downloads/
 outputs/
-CLAUDE.md
 *.xlsx
