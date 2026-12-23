@@ -21,7 +21,7 @@ from layer2_read_papers import run_layer2
 from layer3_extract_information import load_ai, run_layer3
 from layer4_build_knowledge_base import run_layer4
 from layer5_find_evidence import run_layer5
-from layer6_summarise_evidence import MODEL_SOURCE, run_layer6
+from layer6_summarise_evidence import run_layer6
 from layer7_write_dossier import run_layer7
 
 PROJECT = Path(__file__).resolve().parent
@@ -79,7 +79,7 @@ def run_all(target, disease):
 
 
 def main():
-    if MODEL_SOURCE == "gemini" and not os.environ.get("GEMINI_API_KEY"):    # check now, not after a long run
+    if not os.environ.get("GEMINI_API_KEY"):    # check now, not after a long run
         raise ValueError("GEMINI_API_KEY is not set. Layer 6 needs it. "
                          "Add it in PyCharm: Modify Run Configuration, Environment variables.")
     target, disease = get_input()

@@ -14,13 +14,6 @@ Every claim lists its source IDs.
 
 The first run downloads the PubMedBERT model (about 440 MB).
 
-### Ollama instead of Gemini
-
-Layer 6 can use a model that runs on your Mac with Ollama. Then no Gemini key is needed.
-1. Open Ollama.app. It must stay open while Layer 6 runs.
-2. In the Terminal download the model once: `ollama pull llama3.2:3b`
-3. At the top of `layer6_summarise_evidence.py` set `MODEL_SOURCE = "ollama"`. Set it to `"gemini"` to use Gemini again.
-
 ## Run
 
 Press Run on `run_layers1_to_7.py`. It asks for the target and the disease. Press Enter to leave the disease out.
@@ -64,4 +57,3 @@ Overview, genetic evidence, expression, proof of concept, can it be targeted, ex
 - NER only gives a small boost to passages that mention the target. It never removes a passage.
 - Human data counts only where Layer 3 labelled that piece as human, so some claims may be rated lower than they should.
 - Free tier Gemini text may be used by Google. Never send confidential Syngene data.
-- A small local model (Ollama) writes weaker claims than Gemini, so more claims may be dropped and every claim must be read.

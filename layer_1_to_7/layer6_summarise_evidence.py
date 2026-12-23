@@ -8,8 +8,7 @@ and the code checks those names and the numbers in the same way.
 
     python layer6_summarise_evidence.py path/to/run_folder
 
-MODEL_SOURCE chooses the model: "ollama" runs a model on this Mac, "gemini" uses Google's Gemini.
-For Gemini the key is read from the environment variable GEMINI_API_KEY. Never write it in the code.
+The model is Google's Gemini. The key is read from the environment variable GEMINI_API_KEY. Never write it in the code.
 
 Steps, one function for each:
     6.1 collect_evidence   get the text of the evidence from Layer 4
@@ -27,12 +26,8 @@ from pathlib import Path
 
 import requests
 
-MODEL_SOURCE = "ollama"  # "ollama" runs a model on this Mac, "gemini" uses Google's Gemini (needs GEMINI_API_KEY)
-OLLAMA_MODEL = "llama3.2:3b"  # download it once in the Terminal with: ollama pull llama3.2:3b
-OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL = "gemini-3.8-flash"
 MODEL_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-MODEL_USED = "ollama " + OLLAMA_MODEL if MODEL_SOURCE == "ollama" else MODEL  # saved in the result for Layer 7
 TRIES = 8
 WAIT = 30  # seconds to wait after a failed try (30, then 60), because the free tier limits requests per minute
 
@@ -99,32 +94,15 @@ def ask_gemini(prompt, key):
     return "".join(p.get("text", "") for p in parts if not p.get("thought"))
 
 
-def ask_ollama(prompt):
-    """Send the prompt to Ollama on this Mac and return the answer text."""
-    body = {"model": OLLAMA_MODEL, "prompt": prompt, "stream": False, "format": "json",
-            "options": {"num_ctx": 16384}}  # num_ctx: how much text the model can read at once
-    try:
-        reply = requests.post(OLLAMA_URL, json=body, timeout=600)  # a local model is slow, so wait up to 10 minutes
-    except requests.ConnectionError:  # trying again cannot help, so stop at once
-        raise RuntimeError("Ollama is not running. Open Ollama.app, then run Layer 6 again.")
-    if reply.status_code == 404:
-        raise RuntimeError(f"The model {OLLAMA_MODEL} is not downloaded. In the Terminal run: ollama pull {OLLAMA_MODEL}")
-    reply.raise_for_status()
-    return reply.json()["response"]
-
-
 def ask_model(prompt, keys=("claims",)):
-    """Send one prompt to the model chosen in MODEL_SOURCE and return its answer as a dictionary.
+    """Send one prompt to Gemini and return its answer as a dictionary.
     To use another model, change only this part of the file."""
     key = os.environ.get("GEMINI_API_KEY")
-    if MODEL_SOURCE == "gemini" and not key:
+    if not key:
         raise ValueError("GEMINI_API_KEY is not set. See the README for how to add it in PyCharm.")
     for attempt in range(1, TRIES + 1):
         try:
-            if MODEL_SOURCE == "ollama":
-                text = ask_ollama(prompt)
-            else:
-                text = ask_gemini(prompt, key)
+            text = ask_gemini(prompt, key)
             answer = json.loads(text)
             if not any(isinstance(answer.get(key), list) for key in keys):
                 raise ValueError("the answer has no list called " + " or ".join(keys))
@@ -339,7 +317,7 @@ def run_layer6(run_folder):
         swot_note = str(error)
         print(f"      The SWOT was not made: {swot_note[:150]}")
 
-    result = {"model": MODEL_USED, "sections": sections, "swot": swot, "swot_dropped_points": swot_dropped,
+    result = {"model": MODEL, "sections": sections, "swot": swot, "swot_dropped_points": swot_dropped,
               "swot_note": swot_note}
     (run / "layer6_summaries.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"   Saved {sum(len(s['claims']) for s in sections)} claims in {run / 'layer6_summaries.json'}")
