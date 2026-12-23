@@ -1,0 +1,9 @@
+requests>=2.31
+urllib3<2
+numpy
+transformers>=4.44,<5
+torch>=2.2
+sentence-transformers>=3,<4
+rank-bm25
+chromadb==1.5.9
+python-docx==1.2.0
